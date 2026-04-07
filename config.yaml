@@ -1,0 +1,14 @@
+# config.yaml
+
+#config for the data averager tool
+
+#global settings
+settings: 
+  project_name: Research Data Averager
+  version: 1.0.0
+  log_level: INFO
+
+#Input data section
+data:
+  sample_data: [1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5, 9.5]
+  units: "Abritrary"
